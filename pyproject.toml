@@ -1,0 +1,6 @@
+[project]
+name = 'child-dir-sizes'
+version = '0.1.0'
+description = 'Print total sizes for immediate child directories.'
+authors = [{ name = 'Joris Dekker' }]
+requires-python = '>=3.10'
